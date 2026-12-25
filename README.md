@@ -2,19 +2,19 @@
 
 ### Recent Pull Requests
 
-- [tpl/strings: Rewrite truncate using the hhtml scanner](https://github.com/gohugoio/hugo/pull/15516) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
-- [Update Go 1.26.x/1.27.x, GitHub Actions, go.mod Go 1.26, dependencies](https://github.com/gohugoio/hugoreleaser/pull/50) on [gohugoio/hugoreleaser](https://github.com/gohugoio/hugoreleaser) (5 days ago)
-- [Remove the extended build from the release](https://github.com/gohugoio/hugo/pull/15507) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (5 days ago)
-- [Misc. adjustments needed by Hugo](https://github.com/gohugoio/hugoreleaser/pull/49) on [gohugoio/hugoreleaser](https://github.com/gohugoio/hugoreleaser) (5 days ago)
-- [Remove libsass and the extended build tag](https://github.com/gohugoio/hugo/pull/15503) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (5 days ago)
+- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Keep inline scripts and styles that would be read as markup when minified](https://github.com/bep/myminify/pull/1) on [bep/myminify](https://github.com/bep/myminify) (3 days ago)
+- [segments: Fix OR between multiple include/exclude filters](https://github.com/gohugoio/hugo/pull/15833) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
+- [hugolib: Fix change detection of aggregated dates on rebuilds](https://github.com/gohugoio/hugo/pull/15831) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
 
 ### Recent sponsors (big thank you!)
 
-- [NethumL](https://github.com/NethumL) (1 week ago)
-- [BasedScience](https://github.com/BasedScience) (1 month ago)
-- [momasta](https://github.com/momasta) (6 months ago)
-- [piotr-lasota](https://github.com/piotr-lasota) (8 months ago)
-- [photostructure](https://github.com/photostructure) (8 months ago)
+- [jpg](https://github.com/jpg) (6 days ago)
+- [zoroqi](https://github.com/zoroqi) (1 week ago)
+- [norberteder](https://github.com/norberteder) (1 week ago)
+- [luca-mancini](https://github.com/luca-mancini) (3 weeks ago)
+- [jobee](https://github.com/jobee) (4 weeks ago)
 
 For more information, see [the sponsors page](https://github.com/sponsors/bep/).
 
