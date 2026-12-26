@@ -2,17 +2,17 @@
 
 ### Recent Pull Requests
 
-- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Keep inline scripts and styles that would be read as markup when minified](https://github.com/bep/myminify/pull/1) on [bep/myminify](https://github.com/bep/myminify) (3 days ago)
-- [segments: Fix OR between multiple include/exclude filters](https://github.com/gohugoio/hugo/pull/15833) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
-- [hugolib: Fix change detection of aggregated dates on rebuilds](https://github.com/gohugoio/hugo/pull/15831) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
+- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
+- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
+- [Keep inline scripts and styles that would be read as markup when minified](https://github.com/bep/myminify/pull/1) on [bep/myminify](https://github.com/bep/myminify) (4 days ago)
+- [segments: Fix OR between multiple include/exclude filters](https://github.com/gohugoio/hugo/pull/15833) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (4 days ago)
+- [hugolib: Fix change detection of aggregated dates on rebuilds](https://github.com/gohugoio/hugo/pull/15831) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (4 days ago)
 
 ### Recent sponsors (big thank you!)
 
-- [jpg](https://github.com/jpg) (6 days ago)
+- [jpg](https://github.com/jpg) (1 week ago)
 - [zoroqi](https://github.com/zoroqi) (1 week ago)
-- [norberteder](https://github.com/norberteder) (1 week ago)
+- [norberteder](https://github.com/norberteder) (2 weeks ago)
 - [luca-mancini](https://github.com/luca-mancini) (3 weeks ago)
 - [jobee](https://github.com/jobee) (4 weeks ago)
 
