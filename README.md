@@ -2,11 +2,11 @@
 
 ### Recent Pull Requests
 
-- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15872) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
-- [Keep inline scripts and styles that would be read as markup when minified](https://github.com/bep/myminify/pull/1) on [bep/myminify](https://github.com/bep/myminify) (4 days ago)
-- [segments: Fix OR between multiple include/exclude filters](https://github.com/gohugoio/hugo/pull/15833) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (4 days ago)
+- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15872) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
+- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
+- [Keep inline scripts and styles that would be read as markup when minified](https://github.com/bep/myminify/pull/1) on [bep/myminify](https://github.com/bep/myminify) (5 days ago)
+- [segments: Fix OR between multiple include/exclude filters](https://github.com/gohugoio/hugo/pull/15833) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (5 days ago)
 
 ### Recent sponsors (big thank you!)
 
@@ -14,7 +14,7 @@
 - [zoroqi](https://github.com/zoroqi) (1 week ago)
 - [norberteder](https://github.com/norberteder) (2 weeks ago)
 - [luca-mancini](https://github.com/luca-mancini) (3 weeks ago)
-- [jobee](https://github.com/jobee) (4 weeks ago)
+- [jobee](https://github.com/jobee) (1 month ago)
 
 For more information, see [the sponsors page](https://github.com/sponsors/bep/).
 
