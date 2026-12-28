@@ -2,11 +2,11 @@
 
 ### Recent Pull Requests
 
-- [Mis search fixes](https://github.com/gohugoio/hugo/pull/15882) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15881) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15872) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
-- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (4 days ago)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (4 days ago)
+- [Misc Debian builder issues](https://github.com/gohugoio/hugo/pull/15901) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
+- [Fix potentical deadlock in Hugo&#39;s memcache](https://github.com/gohugoio/hugo/pull/15900) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
+- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15899) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
+- [Mix config fixes/improvements](https://github.com/gohugoio/hugo/pull/15897) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
+- [content: Document search.excludeSelectors](https://github.com/gohugoio/hugoDocs/pull/3995) on [gohugoio/hugoDocs](https://github.com/gohugoio/hugoDocs) (today)
 
 ### Recent sponsors (big thank you!)
 
