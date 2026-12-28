@@ -2,11 +2,11 @@
 
 ### Recent Pull Requests
 
-- [Mis search fixes](https://github.com/gohugoio/hugo/pull/15882) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15881) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15872) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (3 days ago)
+- [Mis search fixes](https://github.com/gohugoio/hugo/pull/15882) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Misc fixes](https://github.com/gohugoio/hugo/pull/15881) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15872) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
+- [config: Block themes from setting enableInlineShortcodes and deprecate it](https://github.com/gohugoio/hugo/pull/15859) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (4 days ago)
+- [Misc fixes](https://github.com/gohugoio/hugo/pull/15856) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (4 days ago)
 
 ### Recent sponsors (big thank you!)
 
