@@ -2,11 +2,11 @@
 
 ### Recent Pull Requests
 
+- [resources/images: Fix distorted smart fill when upscaling one side](https://github.com/gohugoio/hugo/pull/15910) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
+- [config: Fix command line flags being overridden by the config](https://github.com/gohugoio/hugo/pull/15909) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
+- [Port mapstructure usage to mapstruct](https://github.com/gohugoio/hugo/pull/15904) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
 - [Misc fixes](https://github.com/gohugoio/hugo/pull/15902) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
 - [Misc Debian builder issues](https://github.com/gohugoio/hugo/pull/15901) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Fix potentical deadlock in Hugo&#39;s memcache](https://github.com/gohugoio/hugo/pull/15900) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15899) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Mix config fixes/improvements](https://github.com/gohugoio/hugo/pull/15897) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
 
 ### Recent sponsors (big thank you!)
 
