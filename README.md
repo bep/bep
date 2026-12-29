@@ -2,16 +2,16 @@
 
 ### Recent Pull Requests
 
-- [Misc Debian builder issues](https://github.com/gohugoio/hugo/pull/15901) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [Fix potentical deadlock in Hugo&#39;s memcache](https://github.com/gohugoio/hugo/pull/15900) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15899) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [Mix config fixes/improvements](https://github.com/gohugoio/hugo/pull/15897) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [content: Document search.excludeSelectors](https://github.com/gohugoio/hugoDocs/pull/3995) on [gohugoio/hugoDocs](https://github.com/gohugoio/hugoDocs) (today)
+- [Misc fixes](https://github.com/gohugoio/hugo/pull/15902) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Misc Debian builder issues](https://github.com/gohugoio/hugo/pull/15901) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Fix potentical deadlock in Hugo&#39;s memcache](https://github.com/gohugoio/hugo/pull/15900) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Misc search fixes](https://github.com/gohugoio/hugo/pull/15899) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Mix config fixes/improvements](https://github.com/gohugoio/hugo/pull/15897) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
 
 ### Recent sponsors (big thank you!)
 
 - [jpg](https://github.com/jpg) (1 week ago)
-- [zoroqi](https://github.com/zoroqi) (1 week ago)
+- [zoroqi](https://github.com/zoroqi) (2 weeks ago)
 - [norberteder](https://github.com/norberteder) (2 weeks ago)
 - [luca-mancini](https://github.com/luca-mancini) (3 weeks ago)
 - [jobee](https://github.com/jobee) (1 month ago)
