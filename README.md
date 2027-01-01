@@ -2,11 +2,11 @@
 
 ### Recent Pull Requests
 
+- [Add publish build hooks](https://github.com/gohugoio/hugo/pull/15955) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
+- [images: Add width, height and minsize options to images.Text](https://github.com/gohugoio/hugo/pull/15953) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
 - [tocss: Fix Sass imports with trailing slash](https://github.com/gohugoio/hugo/pull/15941) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
 - [search: Skip svg, noscript and template text in summaries](https://github.com/gohugoio/hugo/pull/15936) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
 - [Misc fixes](https://github.com/gohugoio/hugo/pull/15935) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
-- [deps: Upgrade github.com/tdewolff/minify/v2 v2.25.0 =&gt; v2.25.1](https://github.com/gohugoio/hugo/pull/15929) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
-- [Misc server error handling fixes](https://github.com/gohugoio/hugo/pull/15928) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
 
 ### Recent sponsors (big thank you!)
 
