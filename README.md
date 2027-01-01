@@ -2,18 +2,18 @@
 
 ### Recent Pull Requests
 
-- [tocss: Fix Sass imports with trailing slash](https://github.com/gohugoio/hugo/pull/15941) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [search: Skip svg, noscript and template text in summaries](https://github.com/gohugoio/hugo/pull/15936) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15935) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [deps: Upgrade github.com/tdewolff/minify/v2 v2.25.0 =&gt; v2.25.1](https://github.com/gohugoio/hugo/pull/15929) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [Misc server error handling fixes](https://github.com/gohugoio/hugo/pull/15928) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [tocss: Fix Sass imports with trailing slash](https://github.com/gohugoio/hugo/pull/15941) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [search: Skip svg, noscript and template text in summaries](https://github.com/gohugoio/hugo/pull/15936) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
+- [Misc fixes](https://github.com/gohugoio/hugo/pull/15935) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
+- [deps: Upgrade github.com/tdewolff/minify/v2 v2.25.0 =&gt; v2.25.1](https://github.com/gohugoio/hugo/pull/15929) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
+- [Misc server error handling fixes](https://github.com/gohugoio/hugo/pull/15928) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
 
 ### Recent sponsors (big thank you!)
 
 - [jpg](https://github.com/jpg) (1 week ago)
 - [zoroqi](https://github.com/zoroqi) (2 weeks ago)
 - [norberteder](https://github.com/norberteder) (2 weeks ago)
-- [luca-mancini](https://github.com/luca-mancini) (3 weeks ago)
+- [luca-mancini](https://github.com/luca-mancini) (4 weeks ago)
 - [jobee](https://github.com/jobee) (1 month ago)
 
 For more information, see [the sponsors page](https://github.com/sponsors/bep/).
