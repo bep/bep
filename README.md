@@ -2,11 +2,11 @@
 
 ### Recent Pull Requests
 
+- [Add Netlify support and a publish build hook](https://github.com/bep/hugo-mod-edgega/pull/1) on [bep/hugo-mod-edgega](https://github.com/bep/hugo-mod-edgega) (today)
+- [Testing new publish hooks](https://github.com/gohugoio/hugoDocs/pull/4010) on [gohugoio/hugoDocs](https://github.com/gohugoio/hugoDocs) (today)
 - [Add publish build hooks](https://github.com/gohugoio/hugo/pull/15955) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
 - [images: Add width, height and minsize options to images.Text](https://github.com/gohugoio/hugo/pull/15953) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
 - [tocss: Fix Sass imports with trailing slash](https://github.com/gohugoio/hugo/pull/15941) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
-- [search: Skip svg, noscript and template text in summaries](https://github.com/gohugoio/hugo/pull/15936) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
-- [Misc fixes](https://github.com/gohugoio/hugo/pull/15935) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
 
 ### Recent sponsors (big thank you!)
 
