@@ -2,17 +2,17 @@
 
 ### Recent Pull Requests
 
-- [Add Netlify support and a publish build hook](https://github.com/bep/hugo-mod-edgega/pull/1) on [bep/hugo-mod-edgega](https://github.com/bep/hugo-mod-edgega) (today)
-- [Testing new publish hooks](https://github.com/gohugoio/hugoDocs/pull/4010) on [gohugoio/hugoDocs](https://github.com/gohugoio/hugoDocs) (today)
-- [Add publish build hooks](https://github.com/gohugoio/hugo/pull/15955) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [images: Add width, height and minsize options to images.Text](https://github.com/gohugoio/hugo/pull/15953) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (today)
-- [tocss: Fix Sass imports with trailing slash](https://github.com/gohugoio/hugo/pull/15941) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [Add Netlify support and a publish build hook](https://github.com/bep/hugo-mod-edgega/pull/1) on [bep/hugo-mod-edgega](https://github.com/bep/hugo-mod-edgega) (1 day ago)
+- [Testing new publish hooks](https://github.com/gohugoio/hugoDocs/pull/4010) on [gohugoio/hugoDocs](https://github.com/gohugoio/hugoDocs) (1 day ago)
+- [Add publish build hooks](https://github.com/gohugoio/hugo/pull/15955) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [images: Add width, height and minsize options to images.Text](https://github.com/gohugoio/hugo/pull/15953) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (1 day ago)
+- [tocss: Fix Sass imports with trailing slash](https://github.com/gohugoio/hugo/pull/15941) on [gohugoio/hugo](https://github.com/gohugoio/hugo) (2 days ago)
 
 ### Recent sponsors (big thank you!)
 
-- [jpg](https://github.com/jpg) (1 week ago)
+- [jpg](https://github.com/jpg) (2 weeks ago)
 - [zoroqi](https://github.com/zoroqi) (2 weeks ago)
-- [norberteder](https://github.com/norberteder) (2 weeks ago)
+- [norberteder](https://github.com/norberteder) (3 weeks ago)
 - [luca-mancini](https://github.com/luca-mancini) (4 weeks ago)
 - [jobee](https://github.com/jobee) (1 month ago)
 
